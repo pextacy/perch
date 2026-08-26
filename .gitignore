@@ -1,0 +1,47 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts.bak
+
+# native
+/ios
+/android
+
+# env & secrets (CLAUDE.md §0.4)
+.env
+.env.local
+.env.*.local
+
+# signing / store credentials — never commit
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+*.cer
+google-services.json
+GoogleService-Info.plist
+.netrc
+
+# Supabase CLI local state
+supabase/.temp/
+supabase/.branches/
+
+# testing
+coverage/
+
+# macOS / editors
+.DS_Store
+*.log
+npm-debug.*
+.vscode/
+.idea/
+
+# EAS
+.easignore
